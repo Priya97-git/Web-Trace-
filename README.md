@@ -102,36 +102,9 @@ npm run dev
 
 Open the local URL displayed in your terminal to access the WebTrace dashboard.
 
-## 📁 Project Structure
-
-```text
-Web-Trace-/
-│
-├── backend/
-│   ├── main.py
-│   ├── requirements.txt
-│   ├── Sample_History.db
-│   ├── create_sample_history.py
-│   └── create_sample_downloads.py
-│
-├── frontend/
-│   ├── src/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   ├── main.jsx
-│   │   └── index.css
-│   ├── index.html
-│   ├── package.json
-│   ├── package-lock.json
-│   └── vite.config.js
-│
-├── .gitignore
-└── README.md
-```
-
 ## 👩‍💻 Author
 
-**Priya Kanagaraj**
+**Priya K**
 
 *Exploring Digital Footprints. Investigating Threats. Building a Safer Digital World.*
 
