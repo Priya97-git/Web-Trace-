@@ -1,16 +1,41 @@
-# React + Vite
+# 🔍 WebTrace
+### Every Click Leaves a Trace. Every Trace Tells a Story. Uncover the Threat.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**WebTrace** is a cybersecurity investigation tool designed to analyze browser activity and uncover potentially suspicious digital footprints. It examines browsing history, download records and website activity to provide meaningful security insights through an interactive dashboard.
 
-Currently, two official plugins are available:
+## 🎯 Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+WebTrace explores how everyday browser activity can be examined to identify unusual patterns and potentially unsafe online interactions. It aims to simplify digital footprint analysis and support cybersecurity awareness and investigation.
 
-## React Compiler
+## ✨ Key Features
+- Browser History Analysis
+- Download Activity Inspection
+- Suspicious URL Investigation
+- Digital Footprint Analysis
+- Interactive Security Dashboard
+- Sample Data Generation for Testing
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⚙️ How It Works
+1. Collects browser history and download-related records.
+2. Examines available activity information.
+3. Highlights potentially suspicious activity.
+4. Presents investigation insights through a dashboard.
 
-## Expanding the Oxlint configuration
+## 🛠️ Technologies Used
+- React
+- JavaScript
+- Vite
+- Python
+- SQLite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🔐 Project Objective
+
+To explore browser activity analysis, digital footprint investigation and cybersecurity awareness through an interactive platform.
+
+## 👩‍💻 Author
+**Priya K**
+
+*Exploring Digital Footprints. Investigating Threats. Building a Safer Digital World.*
+
+## Disclaimer
+This project is developed for educational and cybersecurity research purposes. Findings are indicators for further investigation, not definitive proof of malicious activity.
